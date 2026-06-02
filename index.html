@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    body {
+        background-color: #2ac9c9;
+    }
+
+    input#input {
+        padding: 10px 5px;
+        border: 1px solid #000000;
+        border-radius: 12px;
+    }
+
+    button#btn {
+        padding: 10px 25px;
+        border: 1px solid green;
+        border-radius: 12px;
+        background-color: green;
+        color: #fff;
+    }
+
+    .display-result {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .display {
+        margin: auto;
+        width: 245px;
+        height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        gap: 20px;
+        margin-top: 20px;
+        /* background-color: #fff; */
+    }
+</style>
+
+<body>
+    <h1 style="text-align: center; padding: 30vh 0px 0px;">Weather App</h1>
+
+    <div class="display-result">
+        <input type="text" id="input" placeholder="Enter city name..." />
+        <button id="btn">Search</button>
+    </div>
+    <div class="display">
+        <div class="img">
+            <img id="image-result" src="" />
+        </div>
+        <div class="temp"></div>
+        <div class="error-message"></div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
