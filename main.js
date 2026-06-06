@@ -32,6 +32,7 @@ const apiUrl = async () => {
 
         // Condition as per base on weather
         if (condition === 'Partly Cloudy') {
+            
             imgResult.src = './images/cloudy.svg';
         }
         else if (condition === 'Sunny') {
@@ -45,6 +46,9 @@ const apiUrl = async () => {
         }
         else if (condition === 'snow') {
             imgResult.src = './images/snowy-1.svg';
+        }
+        else{
+            imgResult.src = './images/thunder.svg';
         }
 
     }
